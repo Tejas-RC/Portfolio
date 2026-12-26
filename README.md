@@ -1,4 +1,4 @@
-![Awesome Portfolio Website](./readme_assets/banner_apw.png)
+![Portfolio](./readme_assets/banner_apw.png)
 
 <div align="center">
 
