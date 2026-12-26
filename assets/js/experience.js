@@ -83,7 +83,7 @@ const volunteershipcards = [
     title: "Hakin-Codes",
     cardImage: "assets/images/experience-page/4.jpg",
     description:
-      "Mentoring for the open source projects Deeppixel, Awesome Developer Portfolios and Doc2Pen.",
+      "Mentoring for open-source projects including Deeppixel and Doc2Pen.",
   },
 ];
 
